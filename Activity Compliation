@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> PUP Courses</title>
+	</head>
+
+
+	<body>
+		<hr size="12" width 100% align="center" />
+		<h1 style="color: gold; text-align: center;"> INTE 202 ACTIVITY 2: HANDS-ON </h1>
+		<hr size="12" width 100% align="center" />
+
+		<hr>
+
+		<h2>Student Information</h2>
+
+		<p>Name: Carl Gabriel B. Didal </p>
+		<p>Program: Diploma in Information Technology</p>
+		<p>Year and Section: DIT 2-3</p>
+		<p>Subject: INTE 202: Integrative Programming and Technology</p>
+		<hr>
+		<a href="https://github.com"> INTE 202 - ACTIVITIES - Github </a> <br/>
+		<hr>
+	</body>
+</html>
